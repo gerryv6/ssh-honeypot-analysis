@@ -1,0 +1,10 @@
+# Raw log files (large, not meant for the repo)
+*.json
+all_cowrie_logs*
+cowrie.json*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+cowrie-env/
